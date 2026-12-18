@@ -1,4 +1,4 @@
-# Theorem 1.3. Coefficient admissibility
+# Lemma 1.3. Coefficient admissibility
 
 ## Statement
 
@@ -63,6 +63,6 @@ These parameters satisfy all positivity conditions. Their denominator constant i
 - [Definition 1.6. Atoms](../../definitions/06_atoms.md).
 - [Definition 1.8. Admissible ratios](../../definitions/08_admissible_ratios.md).
 
-**Theorems**
+**Earlier results**
 
 None.

@@ -1,6 +1,6 @@
-# Definition 1.14. Threshold degree
+# Definition 2.5. Threshold degree
 
-Let $n\in\mathbb{Z}_{\geq1}$ and $f:\lbrace0,1\rbrace^n\to\lbrace0,1\rbrace$. Its **threshold degree** $\deg _{\pm}(f)$ is the minimum total degree of a real polynomial that [strictly sign-represents (Definition 1.13)](13_strict_sign_representation.md) $f$:
+Let $n\in\mathbb{Z}_{\geq1}$ and $f:\lbrace0,1\rbrace^n\to\lbrace0,1\rbrace$. Its **threshold degree** $\deg _{\pm}(f)$ is the minimum total degree of a real polynomial that [strictly sign-represents (Definition 2.4)](13_strict_sign_representation.md) $f$:
 
 $$ \deg_{\pm}(f)=\min\lbrace\deg P:P\in\mathbb{R}[x_1,\ldots,x_n]\text{ strictly sign-represents }f\rbrace. $$
 

@@ -1,8 +1,8 @@
-# Theorem 1.14. Weighted-sum interpolation upper bound
+# Theorem 4.1. Weighted-sum interpolation upper bound
 
 ## Statement
 
-Let $n\in\mathbb{Z}_{\geq1}$ and let a [positive weighted statistic (Definition 1.15)](../../definitions/15_positive_weighted_statistics.md) $t$ have image $T$ of size $M$. For every function $G:T\to\mathbb{R}$, the [score (Definition 1.2)](../../definitions/02_score.md) $\Phi$ given by
+Let $n\in\mathbb{Z}_{\geq1}$ and let a [positive weighted statistic (Definition 4.1)](../../definitions/15_positive_weighted_statistics.md) $t$ have image $T$ of size $M$. For every function $G:T\to\mathbb{R}$, the [score (Definition 1.2)](../../definitions/02_score.md) $\Phi$ given by
 
 $$ \Phi(x)=G(t(x)) $$
 
@@ -84,8 +84,8 @@ For the Boolean consequence, take $G(s)=2F(s)-1$. The realized score is one on t
 - [Definition 1.2. Score](../../definitions/02_score.md).
 - [Definition 1.3. Classification](../../definitions/03_classification.md).
 - [Definition 1.5. Head complexity](../../definitions/05_head_complexity.md).
-- [Definition 1.15. Positive weighted statistics](../../definitions/15_positive_weighted_statistics.md).
+- [Definition 4.1. Positive weighted statistics](../../definitions/15_positive_weighted_statistics.md).
 
-**Theorems**
+**Earlier results**
 
 None.

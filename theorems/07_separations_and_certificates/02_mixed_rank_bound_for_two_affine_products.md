@@ -1,4 +1,4 @@
-# Theorem 2.2. Mixed-rank bound for two affine products
+# Lemma 7.2. Mixed-rank bound for two affine products
 
 ## Statement
 
@@ -6,7 +6,7 @@ Let $L_1,R_1,L_2,R_2$ be [real affine forms (Definition 1.7)](../../definitions/
 
 $$ g(x,y)=L_1(x,y)R_1(x,y)+L_2(x,y)R_2(x,y). $$
 
-For any five sign vectors $s^{(1)},\ldots,s^{(5)}\in\lbrace-1,+1\rbrace^5$, there is a matrix $M\in\mathbb{R}^{5\times5}$ such that the [mixed antipodal difference (Definition 1.23)](../../definitions/23_mixed_antipodal_difference.md) $\Delta g$ satisfies
+For any five sign vectors $s^{(1)},\ldots,s^{(5)}\in\lbrace-1,+1\rbrace^5$, there is a matrix $M\in\mathbb{R}^{5\times5}$ such that the [mixed antipodal difference (Definition 7.2)](../../definitions/23_mixed_antipodal_difference.md) $\Delta g$ satisfies
 
 $$ \Delta g(x,s^{(j)})=\sum_{i=1}^{5}M_{ij}x_i, \qquad x\in\lbrace-1,+1\rbrace^5, \quad j\in\lbrace1,\ldots,5\rbrace, $$
 
@@ -39,8 +39,8 @@ The mixed difference is linear in $g$, so these columns satisfy the asserted ide
 **Definitions**
 
 - [Definition 1.7. Real affine forms](../../definitions/07_real_affine_forms.md).
-- [Definition 1.23. Mixed antipodal difference](../../definitions/23_mixed_antipodal_difference.md).
+- [Definition 7.2. Mixed antipodal difference](../../definitions/23_mixed_antipodal_difference.md).
 
-**Theorems**
+**Earlier results**
 
 None.

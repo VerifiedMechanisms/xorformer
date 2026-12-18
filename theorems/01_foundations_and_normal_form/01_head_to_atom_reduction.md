@@ -1,4 +1,4 @@
-# Theorem 1.1. Head-to-atom reduction
+# Lemma 1.1. Head-to-atom reduction
 
 ## Statement
 
@@ -38,6 +38,6 @@ For $H=0$, the head sum is empty. $\blacksquare$
 - [Definition 1.2. Score](../../definitions/02_score.md).
 - [Definition 1.6. Atoms](../../definitions/06_atoms.md).
 
-**Theorems**
+**Earlier results**
 
 None.

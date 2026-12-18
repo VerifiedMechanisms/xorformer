@@ -20,18 +20,15 @@ The [problem statement](problem_statement.md) defines the research goal and core
 
 The baseline uses token-plus-position embeddings, one softmax self-attention layer, and a thresholded linear readout from a final query token. The query attends to every input position and itself, and its output includes the residual connection. There is no MLP or layer normalization.
 
-Each realization may choose any positive finite model and head dimensions; only the number of heads is minimized. The [definitions](definitions/README.md) specify the architecture, scores, classification convention, and complexity measures.
+Each realization may choose any positive finite model and head dimensions. Only the number of heads is minimized. The [definitions](definitions/README.md) specify the architecture, scores, classification convention, and complexity measures.
 
 ## Mathematical account
 
-The mathematical account develops representations of attention scores, constructions for computing Boolean functions, and lower bounds on head complexity.
-
-The [theorem index](theorems.md) organizes results by chapter and records their dependencies. Each theorem includes a statement and proof, with links to the definitions and earlier results it uses.
-
-Start with the definitions, then read [Chapter 1: Foundations and normal form](theorems/01_foundations_and_normal_form/README.md).
+Start with [The model and its normal form](theorems/01_foundations_and_normal_form/README.md). Each chapter introduces the definitions it needs and links to proofs. The [book contents](theorems/README.md) give the central question of each chapter. The [result index](theorems.md) records proof dependencies and the former numbers of reorganized results.
 
 ## Further reading and contributing
 
+- [Literature review](literature_survey.md) connects the chapter proofs to related work on attention, approximation and Boolean complexity.
 - [Introductory writeup](artifacts/intro-materials/writeup.md): the two-bit XOR example and its geometric interpretation.
 - [Contributing](CONTRIBUTING.md): how to structure results, formalize proofs, and submit contributions.
 - [Agent guidance](AGENTS.md): writing conventions and proof-development workflow.

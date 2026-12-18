@@ -1,4 +1,4 @@
-# Definition 1.15. Positive weighted statistics
+# Definition 4.1. Positive weighted statistics
 
 Let $n\in\mathbb{Z}_{\geq1}$ and let $\lambda=(\lambda_1,\ldots,\lambda_n)\in\mathbb{R}^n$ satisfy $\lambda_i\gt0$ for every coordinate. The corresponding **positive weighted statistic** is the function $t:\lbrace0,1\rbrace^n\to\mathbb{R}$ given by
 

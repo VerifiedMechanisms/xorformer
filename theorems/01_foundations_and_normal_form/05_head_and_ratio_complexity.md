@@ -1,4 +1,4 @@
-# Theorem 1.5. Head and ratio complexity
+# Corollary 1.5. Head and ratio complexity
 
 ## Statement
 
@@ -23,6 +23,6 @@ The feasible sets coincide, including their possible zero element. Their minima 
 - [Definition 1.5. Head complexity](../../definitions/05_head_complexity.md).
 - [Definition 1.9. Ratio complexity](../../definitions/09_ratio_complexity.md).
 
-**Theorems**
+**Earlier results**
 
 - [Theorem 1.4. Exact linear-fractional normal form](04_exact_linear_fractional_normal_form.md).

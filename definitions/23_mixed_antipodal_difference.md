@@ -1,4 +1,4 @@
-# Definition 1.23. Mixed antipodal difference
+# Definition 7.2. Mixed antipodal difference
 
 Let $p,q\in\mathbb{Z}_{\geq1}$ and let $g:\lbrace-1,+1\rbrace^p\times\lbrace-1,+1\rbrace^q\to\mathbb{R}$.
 

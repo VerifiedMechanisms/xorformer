@@ -1,8 +1,8 @@
-# Theorem 1.19. Symmetric threshold complexity
+# Corollary 2.11. Symmetric threshold complexity
 
 ## Statement
 
-Let $n,t$ be integers with $n\geq1$ and $1\leq t\leq n$. The [symmetric threshold (Definition 1.19)](../../definitions/19_symmetric_thresholds.md) $T_{n,t}$ has [head complexity (Definition 1.5)](../../definitions/05_head_complexity.md)
+Let $n,t$ be integers with $n\geq1$ and $1\leq t\leq n$. The [symmetric threshold (Definition 2.8)](../../definitions/19_symmetric_thresholds.md) $T_{n,t}$ has [head complexity (Definition 1.5)](../../definitions/05_head_complexity.md)
 
 $$ H^{\ast}(T_{n,t})=1. $$
 
@@ -10,7 +10,7 @@ It can be computed with one head, all positional embeddings zero, and [model and
 
 $$ d_{\mathrm{model}}=d_{\mathrm{head}}=2. $$
 
-In particular, the OR, AND, and majority functions from Definition 1.19 satisfy
+In particular, the OR, AND, and majority functions from Definition 2.8 satisfy
 
 $$ H^{\ast}(\mathrm{OR}_n)=H^{\ast}(\mathrm{AND}_n)=H^{\ast}(\mathrm{MAJORITY}_n)=1. $$
 
@@ -18,11 +18,11 @@ $$ H^{\ast}(\mathrm{OR}_n)=H^{\ast}(\mathrm{AND}_n)=H^{\ast}(\mathrm{MAJORITY}_n
 
 ### Exact head count
 
-Write $T_{n,t}(x)=F(|x|)$. The weight sequence $F$ is zero for $0\leq s\lt t$ and one for $t\leq s\leq n$. It changes label exactly once, between weights $t-1$ and $t$, so its [sign-change count (Definition 1.18)](../../definitions/18_sign_change_count.md) is $C(F)=1$.
+Write $T_{n,t}(x)=F(|x|)$. The weight sequence $F$ is zero for $0\leq s\lt t$ and one for $t\leq s\leq n$. It changes label exactly once, between weights $t-1$ and $t$, so its [sign-change count (Definition 2.7)](../../definitions/18_sign_change_count.md) is $C(F)=1$.
 
-By [Theorem 1.18](18_exact_symmetric_head_complexity.md), $H^{\ast}(T_{n,t})=C(F)=1$. The stated examples correspond to $t=1,n,\lceil n/2\rceil$, respectively, all of which lie between one and $n$.
+By [Theorem 2.9](09_exact_symmetric_head_complexity.md), $H^{\ast}(T_{n,t})=C(F)=1$. The stated examples correspond to $t=1,n,\lceil n/2\rceil$, respectively, all of which lie between one and $n$.
 
-### Two-dimensional realization
+### Worked construction in two dimensions
 
 Take both dimensions equal to two, with orthonormal basis $u=(1,0)$ and $v=(0,1)$. Set
 
@@ -54,9 +54,9 @@ Strict monotonicity makes this score negative when $k\lt t$ and positive when $k
 - [Definition 1.2. Score](../../definitions/02_score.md).
 - [Definition 1.3. Classification](../../definitions/03_classification.md).
 - [Definition 1.5. Head complexity](../../definitions/05_head_complexity.md).
-- [Definition 1.18. Sign-change count](../../definitions/18_sign_change_count.md).
-- [Definition 1.19. Symmetric thresholds](../../definitions/19_symmetric_thresholds.md).
+- [Definition 2.7. Sign-change count](../../definitions/18_sign_change_count.md).
+- [Definition 2.8. Symmetric thresholds](../../definitions/19_symmetric_thresholds.md).
 
-**Theorems**
+**Earlier results**
 
-- [Theorem 1.18. Exact symmetric head complexity](18_exact_symmetric_head_complexity.md).
+- [Theorem 2.9. Exact symmetric head complexity](09_exact_symmetric_head_complexity.md).

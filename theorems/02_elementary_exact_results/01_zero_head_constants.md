@@ -1,4 +1,4 @@
-# Theorem 1.6. Zero-head constants
+# Proposition 2.1. Zero-head constants
 
 ## Statement
 
@@ -21,6 +21,6 @@ Conversely, suppose $f(x)=c$ for every input, with $c\in\lbrace0,1\rbrace$. Choo
 - [Definition 1.3. Classification](../../definitions/03_classification.md).
 - [Definition 1.5. Head complexity](../../definitions/05_head_complexity.md).
 
-**Theorems**
+**Earlier results**
 
 None.

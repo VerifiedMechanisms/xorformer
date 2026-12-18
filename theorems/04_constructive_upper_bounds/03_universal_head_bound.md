@@ -1,14 +1,14 @@
-# Theorem 1.16. Universal head bound
+# Corollary 4.3. Universal head bound
 
 ## Statement
 
-Let $n\in\mathbb{Z}_{\geq1}$. Every Boolean function $f:\lbrace0,1\rbrace^n\to\lbrace0,1\rbrace$ has finite [positive-image complexity (Definition 1.16)](../../definitions/16_positive_image_complexity.md) $M _{+}(f)$ and [head complexity (Definition 1.5)](../../definitions/05_head_complexity.md) $H^{\ast}(f)$, with
+Let $n\in\mathbb{Z}_{\geq1}$. Every Boolean function $f:\lbrace0,1\rbrace^n\to\lbrace0,1\rbrace$ has finite [positive-image complexity (Definition 4.2)](../../definitions/16_positive_image_complexity.md) $M _{+}(f)$ and [head complexity (Definition 1.5)](../../definitions/05_head_complexity.md) $H^{\ast}(f)$, with
 
 $$ H^{\ast}(f)\leq M_{+}(f)-1\leq2^n-1. $$
 
 ## Proof
 
-Choose the [positive weighted statistic (Definition 1.15)](../../definitions/15_positive_weighted_statistics.md)
+Choose the [positive weighted statistic (Definition 4.1)](../../definitions/15_positive_weighted_statistics.md)
 
 $$ t(x)=\sum_{i=1}^{n}2^{i-1}x_i. $$
 
@@ -24,7 +24,7 @@ The feasible image sizes form a nonempty set of positive integers, so their mini
 
 $$ \lvert\mathrm{Im}(t_{\ast})\rvert=M_{+}(f), \qquad f=F_{\ast}\circ t_{\ast}. $$
 
-Applying [Theorem 1.14](14_weighted_sum_interpolation_upper_bound.md) to this factorization gives a realization with $M_{+}(f)-1$ heads. Thus the feasible head counts are nonempty and
+Applying [Theorem 4.1](01_weighted_sum_interpolation_upper_bound.md) to this factorization gives a realization with $M_{+}(f)-1$ heads. Thus the feasible head counts are nonempty and
 
 $$ H^{\ast}(f)\leq M_{+}(f)-1\leq2^n-1. $$
 
@@ -35,9 +35,9 @@ Both complexities are therefore finite, with the asserted bounds. $\blacksquare$
 **Definitions**
 
 - [Definition 1.5. Head complexity](../../definitions/05_head_complexity.md).
-- [Definition 1.15. Positive weighted statistics](../../definitions/15_positive_weighted_statistics.md).
-- [Definition 1.16. Positive-image complexity](../../definitions/16_positive_image_complexity.md).
+- [Definition 4.1. Positive weighted statistics](../../definitions/15_positive_weighted_statistics.md).
+- [Definition 4.2. Positive-image complexity](../../definitions/16_positive_image_complexity.md).
 
-**Theorems**
+**Earlier results**
 
-- [Theorem 1.14. Weighted-sum interpolation upper bound](14_weighted_sum_interpolation_upper_bound.md).
+- [Theorem 4.1. Weighted-sum interpolation upper bound](01_weighted_sum_interpolation_upper_bound.md).
