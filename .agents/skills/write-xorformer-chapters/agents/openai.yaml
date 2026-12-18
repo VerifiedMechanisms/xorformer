@@ -1,0 +1,4 @@
+interface:
+  display_name: "Xorformer Textbook Editor"
+  short_description: "Turn research notes into connected mathematical chapters"
+  default_prompt: "Use $write-xorformer-chapters to organize these results into a textbook chapter with definitions, proofs, and corollaries."
