@@ -41,3 +41,12 @@ $$ \deg_{\pm}(f)\leq H^{\ast}(f)=L(f)\leq M_{+}(f)-1\leq2^n-1. $$
 | 2.3 | [Strict threshold-degree separation](theorems/02_tdeg_separation_analysis/03_strict_threshold_degree_separation.md) | Theorems 1.12, 1.13, 1.20, 2.1, and 2.2; computability, strict sign representation, real affine forms, separation example, mixed antipodal difference, parity, complexity definitions |
 
 See the [chapter contents](theorems/02_tdeg_separation_analysis/README.md) for the proof structure. The example has threshold degree two and requires at least three heads. Two-bit parity has threshold degree two and requires exactly two heads, so threshold degree does not determine head complexity.
+
+## Chapter 3. Lower bounds and their limitations
+
+| Result | Proof | Dependencies |
+|---|---|---|
+| Theorem 3.1 | [Counting lower bound for head complexity](theorems/03_lower_bounds/01_counting_lower_bound.md) | Theorem 1.4 and Warren's strict sign-pattern theorem |
+| Corollary | [Typical and worst-case lower bounds](theorems/03_lower_bounds/01_counting_lower_bound.md#corollary-typical-and-worst-case-lower-bounds) | Theorem 3.1 and the uniform measure on truth tables |
+
+See the [chapter contents](theorems/03_lower_bounds/README.md) for the distinction between counting classifiers and bounding the complexity of one function.
