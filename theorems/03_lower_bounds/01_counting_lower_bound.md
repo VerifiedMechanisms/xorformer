@@ -88,13 +88,13 @@ Thus $\lvert\mathcal{F} _{n,H}\rvert\leq2^{35n^2H}$ in both regimes. $\blacksqua
 
 ## Corollary. Typical and worst-case lower bounds
 
-Choose $f$ uniformly from all $2^{2^n}$ Boolean truth tables. In this same range,
+Choose $f$ uniformly from all $2^{2^n}$ Boolean truth tables. For $1\leq H\leq 2^n$,
 
-$ \mathbb{P}[H^{\ast}(f)\leq H]\leq\min\left\lbrace1,2^{35n^2H-2^n}\right\rbrace. $
+$$ \mathbb{P}[H^{\ast}(f)\leq H]\leq\min\left\lbrace1,2^{35n^2H-2^n}\right\rbrace. $$
 
 For the explicit threshold $h_n=\left\lfloor2^n/(70n^2)\right\rfloor$, including the cases where $h_n=0$, we have
 
-$ \mathbb{P}[H^{\ast}(f)\leq h_n]\leq2^{-2^{n-1}}, \qquad W(n)\gt h_n. $
+$$ \mathbb{P}[H^{\ast}(f)\leq h_n]\leq2^{-2^{n-1}}, \qquad W(n)\gt h_n. $$
 
 Thus almost all Boolean functions, and in particular the worst case, require $\Omega(2^n/n^2)$ heads. More generally, for every nonnegative integer sequence $H_n=o(2^n/n^2)$, the fraction of truth tables in $\mathcal{F} _{n,H_n}$ tends to zero as $n\to\infty$.
 
