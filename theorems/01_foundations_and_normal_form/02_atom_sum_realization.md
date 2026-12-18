@@ -1,4 +1,4 @@
-# Theorem 1.2. Atom-sum realization
+# Lemma 1.2. Atom-sum realization
 
 ## Statement
 
@@ -40,6 +40,6 @@ This realizes the prescribed score with the stated dimensions. $\blacksquare$
 - [Definition 1.2. Score](../../definitions/02_score.md).
 - [Definition 1.6. Atoms](../../definitions/06_atoms.md).
 
-**Theorems**
+**Earlier results**
 
 None.

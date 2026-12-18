@@ -10,9 +10,9 @@ where $c\in\mathbb{R}$ and every tuple $(A_h,b_h,C_h,d_h)$ is [admissible (Defin
 
 ## Proof
 
-Given a score $\Phi$ realizable with $H$ heads, [Theorem 1.1](01_head_to_atom_reduction.md) expresses it as a constant plus $H$ atoms. Apply [Theorem 1.3](03_coefficient_admissibility.md) to each atom to obtain the required admissible ratios.
+Given a score $\Phi$ realizable with $H$ heads, [Lemma 1.1](01_head_to_atom_reduction.md) expresses it as a constant plus $H$ atoms. Apply [Lemma 1.3](03_coefficient_admissibility.md) to each atom to obtain the required admissible ratios.
 
-Conversely, Theorem 1.3 realizes each prescribed admissible tuple as the coefficients of an atom. [Theorem 1.2](02_atom_sum_realization.md) then realizes their sum plus $c$ with $H$ heads. Each step preserves the score at every input and the number of terms, including empty sums. $\blacksquare$
+Conversely, Lemma 1.3 realizes each prescribed admissible tuple as the coefficients of an atom. [Lemma 1.2](02_atom_sum_realization.md) then realizes their sum plus $c$ with $H$ heads. Each step preserves the score at every input and the number of terms, including empty sums. $\blacksquare$
 
 ## Dependencies
 
@@ -21,8 +21,8 @@ Conversely, Theorem 1.3 realizes each prescribed admissible tuple as the coeffic
 - [Definition 1.2. Score](../../definitions/02_score.md).
 - [Definition 1.8. Admissible ratios](../../definitions/08_admissible_ratios.md).
 
-**Theorems**
+**Earlier results**
 
-- [Theorem 1.1. Head-to-atom reduction](01_head_to_atom_reduction.md).
-- [Theorem 1.2. Atom-sum realization](02_atom_sum_realization.md).
-- [Theorem 1.3. Coefficient admissibility](03_coefficient_admissibility.md).
+- [Lemma 1.1. Head-to-atom reduction](01_head_to_atom_reduction.md).
+- [Lemma 1.2. Atom-sum realization](02_atom_sum_realization.md).
+- [Lemma 1.3. Coefficient admissibility](03_coefficient_admissibility.md).

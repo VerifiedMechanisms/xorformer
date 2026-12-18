@@ -1,6 +1,6 @@
-# Definition 1.21. Exact-count predicates
+# Definition 2.10. Exact-count predicates
 
-Let $n,k$ be integers with $n\geq1$ and $0\leq k\leq n$. Using [Hamming weight (Definition 1.17)](17_symmetric_functions.md) $|x|$, the **exact-count predicate** $\mathrm{EXACT}_{n,k}:\lbrace0,1\rbrace^n\to\lbrace0,1\rbrace$ is
+Let $n,k$ be integers with $n\geq1$ and $0\leq k\leq n$. Using [Hamming weight (Definition 2.6)](17_symmetric_functions.md) $|x|$, the **exact-count predicate** $\mathrm{EXACT}_{n,k}:\lbrace0,1\rbrace^n\to\lbrace0,1\rbrace$ is
 
 $$ \mathrm{EXACT}_{n,k}(x)=\begin{cases} 1 & |x|=k, \cr 0 & |x|\neq k. \end{cases} $$
 

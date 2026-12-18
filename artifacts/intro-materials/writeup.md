@@ -241,7 +241,7 @@ Together, these establish that two attention heads are necessary and sufficient 
 
 **Further directions.** The general parity question is now resolved; broader applications remain of interest:
 
-*   **Parity on more bits.** [Theorem 1.20](../../theorems/01_foundations_and_normal_form/20_parity_complexity.md) gives the exact head count for every positive input length.
+*   **Parity on more bits.** [Corollary 2.10](../../theorems/02_elementary_exact_results/10_parity_complexity.md) gives the exact head count for every positive input length.
 *   ***Wider implications:*** *The geometric constraint is not specific to XOR or binary inputs: for any two token values* $A \neq B$*, a single attention head cannot linearly separate "same" inputs* $\lbrace(A,A),(B,B)\rbrace$ *from "mixed" inputs* $\lbrace(A,B),(B,A)\rbrace$*. This is a purely structural consequence of the weighted-average form of attention, independent of dimension or parameters. Where else does this diagonal-vs-off-diagonal bottleneck limit single-head expressivity?*
 
 [^s2t3zpf12v]: OR(a,b) = max(a,b), AND(a,b) = min(a,b), XOR(a,b) = (a + b) mod 2. XOR is denoted by ⊕ in equations.

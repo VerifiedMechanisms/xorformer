@@ -1,6 +1,6 @@
-# Definition 1.18. Sign-change count
+# Definition 2.7. Sign-change count
 
-Let $f(x)=F(|x|)$ be a [symmetric function (Definition 1.17)](17_symmetric_functions.md). Its **sign-change count** is the number of adjacent weights with different labels:
+Let $f(x)=F(|x|)$ be a [symmetric function (Definition 2.6)](17_symmetric_functions.md). Its **sign-change count** is the number of adjacent weights with different labels:
 
 $$ C(F)=\left|\lbrace k\in\lbrace1,\ldots,n\rbrace:F(k-1)\neq F(k)\rbrace\right|. $$
 

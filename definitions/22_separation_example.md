@@ -1,4 +1,4 @@
-# Definition 1.22. Separation example
+# Definition 7.1. Separation example
 
 For a ten-bit input $z\in\lbrace0,1\rbrace^{10}$, encode its two blocks of five bits as sign vectors:
 
